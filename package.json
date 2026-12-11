@@ -26,7 +26,7 @@
     "@astrojs/sitemap": "3.7.6",
     "astro": "7.4.13",
     "decimal.js": "10.6.0",
-    "preact": "11.2.0",
+    "preact": "11.3.0",
     "zod": "4.6.7"
   },
   "devDependencies": {
